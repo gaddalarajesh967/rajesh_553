@@ -1,1 +1,3 @@
-# rajesh_553
+Gather list of districts and visiting places in Andhra Pradesh
+Collect list of hospitals near to each visiting places
+Develop a bugget 
